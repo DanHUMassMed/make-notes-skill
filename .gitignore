@@ -1,0 +1,27 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Test, lint & coverage caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local agent symlinks & secrets
+.agents/
+.env
+.env.*
+
+# macOS & editors
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
